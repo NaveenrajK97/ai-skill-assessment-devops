@@ -1,3 +1,4 @@
+
 # AI Skill Assessment Platform
 
 ## Project Overview
@@ -17,6 +18,7 @@ The platform helps organizations and educational institutions evaluate candidate
 ### Backend
 - Python
 - FastAPI
+
 
 ### Database
 - PostgreSQL
@@ -48,3 +50,16 @@ ai-skill-assessment-devops/
 ├── Jenkinsfile
 ├── README.md
 └── .gitignore
+
+## Frontend Development
+ 
+The frontend of the AI Skills Assessment Platform will be developed using React.
+ 
+### Frontend Responsibilities
+ 
+- User-friendly interface
+- Login and registration pages
+- Skills assessment interface
+- Dashboard
+- API integration with backend
+- Responsive design
